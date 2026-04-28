@@ -1,0 +1,105 @@
+{{>headers}}
+<title>CRUD-Add Record</title>
+{{>navbar}}
+
+<div class="container my-3">
+    <h5 class="bg-secondary text-light text-center p-2">
+        Update Employee Data
+    </h5>
+
+    <form action="/update/{{data._id}}" method="POST">
+        <div class="row">
+
+          
+            <div class="col-12 mb-3">
+                <label>Name*</label>
+                <input type="text" name="name" placeholder="Enter Employee Name"
+                    class="form-control {{#if errorMessage.name}}border-danger{{/if}}">
+
+                {{#if errorMessage.name}}
+                <p class="text-danger">{{errorMessage.name}}</p>
+                {{/if}}
+            </div>
+
+            
+            <div class="col-md-6 mb-3">
+                <label>Email*</label>
+                <input type="email" name="email" placeholder="Enter Email Address"
+                    class="form-control {{#if errorMessage.email}}border-danger{{/if}}">
+
+                {{#if errorMessage.email}}
+                <p class="text-danger">{{errorMessage.email}}</p>
+                {{/if}}
+            </div>
+
+            
+            <div class="col-md-6 mb-3">
+                <label>Phone Number*</label>
+                <input type="text" name="phone" placeholder="Enter Phone Number"
+                    class="form-control {{#if errorMessage.phone}}border-danger{{/if}}">
+
+                {{#if errorMessage.phone}}
+                <p class="text-danger">{{errorMessage.phone}}</p>
+                {{/if}}
+            </div>
+
+          
+            <div class="col-md-6 mb-3">
+                <label>Designation*</label>
+                <input type="text" name="designation" placeholder="Enter Designation"
+                    class="form-control {{#if errorMessage.designation}}border-danger{{/if}}">
+
+                {{#if errorMessage.designation}}
+                <p class="text-danger">{{errorMessage.designation}}</p>
+                {{/if}}
+            </div>
+
+            
+            <div class="col-md-6 mb-3">
+                <label>Salary*</label>
+                <input type="number" name="salary" placeholder="Enter salary"
+                    class="form-control {{#if errorMessage.salary}}border-danger{{/if}}">
+
+                {{#if errorMessage.salary}}
+                <p class="text-danger">{{errorMessage.salary}}</p>
+                {{/if}}
+            </div>
+
+
+            <div class="col-md-6 mb-3">
+                <label>State*</label>
+                <input type="text" name="state" placeholder="state"
+                    class="form-control {{#if errorMessage.state}}border-danger{{/if}}">
+
+                {{#if errorMessage.state}}
+                <p class="text-danger">{{errorMessage.state}}</p>
+                {{/if}}
+            </div>
+
+            
+            <div class="col-md-6 mb-3">
+                <label>City*</label>
+                <input type="text" name="city" placeholder="city"
+                    class="form-control {{#if errorMessage.city}}border-danger{{/if}}">
+
+                {{#if errorMessage.state}}
+                <p class="text-danger">{{errorMessage.state}}</p>
+                {{/if}}
+            </div>
+
+            
+          
+          
+         
+            
+            <div class="col-12">
+                <button type="submit" class="btn btn-secondary w-100">
+                   Update
+                </button>
+            </div>
+
+        </div>
+    </form>
+</div>
+
+{{>footer}}

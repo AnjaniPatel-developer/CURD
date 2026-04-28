@@ -1,0 +1,48 @@
+{{>headers}}
+<title>CRUD-home</title>
+{{>navbar}}
+<div class="container my-3">
+    <h5 class="bg-secondary p-2  text-light text-center"> Create Employee Data</h5>
+
+    <div class="table-responsive">
+        <table class="table table-bordered">
+            <thead>
+                <tr>
+                    <th>_id</th>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Phone</th>
+                    <th>Designation</th>
+                    <th>Salary</th>
+                    <th>State</th>
+                    <th>City</th>
+
+                </tr>
+            </thead>
+            <tbody>
+                {{#each data}}
+                <tr>
+                    <td>{{_id}}</td>
+                    <td>{{name}}</td>
+                    <td>{{email}}</td>
+                    <td>{{phone}}</td>
+                    <td>{{designation}}</td>
+                    <td>{{salary}}</td>
+                    <td>{{state}}</td>
+                    <td>{{city}}</td>
+                    <td><a href="/update/{{_id}}" class="btn btn-primary">  <i class="bi bi-pencil"></i>   </a>  </td>
+                    <td><a href="/delete/{{_id}}" class="btn btn-danger">  <i class="bi bi-trash"></i>   </a>  </td>
+                        
+                      
+                   
+                    
+
+                </tr>
+                {{/each}}
+            </tbody>
+
+        </table>
+
+    </div>
+</div>
+{{>footer}}
